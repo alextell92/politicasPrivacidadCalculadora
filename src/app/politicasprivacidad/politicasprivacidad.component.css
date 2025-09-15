@@ -1,0 +1,44 @@
+.PoliticaPrivacidad{
+    background-color: #e9e7e7;
+    padding:0 120px 0 120px ;
+    border-radius: 5px;
+
+    
+}
+
+
+.contenedorpolitica{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;   
+    background-color: #e2e1e1;
+   
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.contenedorpolitica section{
+    text-align: justify;
+    width: 100%;
+    max-width: 800px;   
+    padding: 2px;
+  
+  
+}
+
+/* Estilo responsivo */
+@media (max-width: 768px) {
+
+    .PoliticaPrivacidad{
+        padding: 0 20px 0 20px ;
+    }
+    .contenedorpolitica{
+        padding: 10px;   
+    }
+    .contenedorpolitica section{
+     
+        font-size: 25px;
+    }
+ 
+}

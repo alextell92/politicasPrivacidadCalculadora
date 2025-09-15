@@ -3,10 +3,16 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
+import { HomeComponent } from './home/home.component';
+import { BarraComponent } from './share/barra/barra.component';
+import { PoliticasprivacidadComponent } from './politicasprivacidad/politicasprivacidad.component';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    HomeComponent,
+    BarraComponent,
+    PoliticasprivacidadComponent
   ],
   imports: [
     BrowserModule,
